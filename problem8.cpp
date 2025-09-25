@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int n;
+    cout << "Enter a number: ";
+    cin >> n;
+    cout << "digits in reverse order" << endl;
+    while (n>0) {
+        cout << n%10 << endl;
+        n/=10;
+
+
+    }
+    cout << endl;
+    return 0;
+}
